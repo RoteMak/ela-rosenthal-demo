@@ -1,0 +1,1993 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>אלה רוזנטל | פיזיותרפיה התפתחותית ורצפת אגן ילדים ברחובות</title>
+  <meta name="description" content="אלה רוזנטל – פיזיותרפיסטית התפתחותית מוסמכת, מומחית לשיקום רצפת אגן ילדים ומנחת הורים פרטנית ברחובות. קליניקה פרטית בחיים ויצמן 15, רחובות. עברית, אנגלית ורוסית." />
+  <meta property="og:title" content="אלה רוזנטל | פיזיותרפיה התפתחותית ורצפת אגן ילדים ברחובות" />
+  <meta property="og:description" content="ליווי פיזיותרפי התפתחותי לתינוקות וילדים, שיקום רצפת אגן והדרכת הורים בגישת גוף–נפש. קליניקה פרטית בחיים ויצמן 15, רחובות." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/clinic-hero.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%231F4E5A'/%3E%3Cpath d='M18 42c0-11 7-20 14-20s14 9 14 20' fill='none' stroke='%23FCF9F4' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M25 42c0-6 3.5-11 7-11s7 5 7 11' fill='none' stroke='%23D98468' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='15' r='3.5' fill='%23D98468'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Heebo:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FCF9F4;
+      --bg-soft: #F4EFE6;
+      --surface: #FFFFFF;
+      --surface-tint: #EFF4F2;
+      --ink: #1D2B2F;
+      --ink-muted: #526166;
+      --teal: #1F4E5A;
+      --teal-dark: #163A44;
+      --teal-soft: #E5EFF1;
+      --terra: #C46D52;
+      --terra-soft: #F7E8E1;
+      --sage: #6E8B7D;
+      --sage-soft: #EBF1EE;
+      --border: rgba(31, 78, 90, 0.11);
+      --border-strong: rgba(31, 78, 90, 0.2);
+      --shadow-sm: 0 4px 18px rgba(29, 43, 47, 0.05);
+      --shadow-md: 0 14px 36px rgba(29, 43, 47, 0.08);
+      --shadow-lg: 0 24px 56px rgba(29, 43, 47, 0.11);
+      --radius-sm: 12px;
+      --radius-md: 20px;
+      --radius-lg: 28px;
+      --font-serif: 'Frank Ruhl Libre', Georgia, serif;
+      --font-sans: 'Heebo', system-ui, -apple-system, sans-serif;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: hidden;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin-inline: auto;
+      padding-inline: 20px;
+    }
+
+    /* ===== HEADER ===== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 90;
+      background: rgba(252, 249, 244, 0.9);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      min-height: 74px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 44px;
+      height: 44px;
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+      min-width: 0;
+    }
+
+    .brand-name {
+      font-family: var(--font-serif);
+      font-size: 1.28rem;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      color: var(--terra);
+      font-weight: 500;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .main-nav {
+      display: none;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .main-nav a {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-muted);
+      transition: color 0.2s ease;
+    }
+
+    .main-nav a:hover {
+      color: var(--teal);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    .header-phone {
+      display: none;
+      font-size: 0.94rem;
+      font-weight: 600;
+      color: var(--ink);
+      direction: ltr;
+    }
+
+    .header-phone:hover {
+      color: var(--teal);
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      font-family: var(--font-sans);
+      font-size: 0.94rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1.5px solid transparent;
+      transition: transform 0.18s ease, background-color 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+      white-space: nowrap;
+    }
+
+    .btn:active {
+      transform: translateY(1px);
+    }
+
+    .btn-primary {
+      background: var(--teal);
+      color: #FFFFFF;
+      box-shadow: 0 8px 22px rgba(31, 78, 90, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--teal-dark);
+      transform: translateY(-1px);
+      box-shadow: 0 12px 28px rgba(31, 78, 90, 0.28);
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+      background: var(--teal-soft);
+    }
+
+    .btn-soft {
+      background: var(--terra-soft);
+      color: #8C412A;
+      border-color: rgba(196, 109, 82, 0.22);
+    }
+
+    .btn-soft:hover {
+      background: #F1D9CD;
+    }
+
+    .btn-sm {
+      padding: 9px 16px;
+      font-size: 0.86rem;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      position: relative;
+      padding: 28px 0 46px;
+      background:
+        radial-gradient(circle at 88% 12%, rgba(196, 109, 82, 0.11), transparent 44%),
+        radial-gradient(circle at 12% 88%, rgba(31, 78, 90, 0.08), transparent 48%),
+        var(--bg);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-media {
+      position: relative;
+      max-width: 520px;
+      width: 100%;
+      margin-inline: auto;
+    }
+
+    .hero-arch {
+      position: relative;
+      border-radius: 140px 140px 28px 28px;
+      overflow: hidden;
+      border: 6px solid #FFFFFF;
+      box-shadow: var(--shadow-lg);
+      background: var(--bg-soft);
+      aspect-ratio: 4 / 3;
+    }
+
+    .hero-arch img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .hero-badge {
+      position: absolute;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(31, 78, 90, 0.1);
+      border-radius: 16px;
+      box-shadow: var(--shadow-md);
+      padding: 10px 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      z-index: 2;
+    }
+
+    .hero-badge-top {
+      top: 14px;
+      left: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    .hero-badge-bottom {
+      bottom: -14px;
+      right: 12px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      padding: 11px 16px;
+    }
+
+    .stars {
+      color: #D99B26;
+      letter-spacing: 1px;
+      font-size: 0.92rem;
+      line-height: 1;
+    }
+
+    .badge-title {
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .badge-meta {
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--terra);
+      flex-shrink: 0;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-serif);
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .hero h1 {
+      font-size: clamp(2.15rem, 5.5vw, 3.45rem);
+      line-height: 1.13;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      margin-bottom: 18px;
+    }
+
+    .highlight {
+      color: var(--teal);
+      background: linear-gradient(180deg, transparent 66%, rgba(196, 109, 82, 0.25) 66%, rgba(196, 109, 82, 0.25) 94%, transparent 94%);
+      padding-inline: 4px;
+    }
+
+    .hero-lead {
+      font-size: 1.04rem;
+      color: var(--ink-muted);
+      margin: 0 0 20px;
+      max-width: 560px;
+    }
+
+    .hero-info-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 12px 15px;
+      margin-bottom: 22px;
+      font-size: 0.9rem;
+      color: var(--ink);
+    }
+
+    .hero-info-card svg {
+      flex-shrink: 0;
+      color: var(--terra);
+      margin-top: 2px;
+    }
+
+    .hero-ctas {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .hero-trust-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.84rem;
+      color: var(--ink-muted);
+    }
+
+    .hero-trust-inline span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-trust-inline svg {
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+
+    /* ===== CREDENTIAL STRIP ===== */
+    .trust-strip {
+      padding: 10px 0 44px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .trust-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 14px 14px;
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .trust-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 11px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .trust-icon.terra {
+      background: var(--terra-soft);
+      color: var(--terra);
+    }
+
+    .trust-item h3 {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .trust-item p {
+      margin: 0;
+      font-size: 0.79rem;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+
+    /* ===== SECTIONS COMMON ===== */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-soft {
+      background: var(--bg-soft);
+      border-block: 1px solid var(--border);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .section-head.centered {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--terra);
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.85rem, 4vw, 2.6rem);
+      line-height: 1.18;
+      margin-bottom: 12px;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: var(--ink-muted);
+      font-size: 1rem;
+    }
+
+    /* ===== SPECIALTIES ===== */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .spec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .spec-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .spec-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .spec-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--teal-soft);
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .spec-card.accent .spec-icon {
+      background: var(--terra-soft);
+      color: var(--terra);
+    }
+
+    .spec-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      color: var(--ink-muted);
+    }
+
+    .spec-card h3 {
+      font-size: 1.32rem;
+      line-height: 1.25;
+    }
+
+    .spec-card p {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink-muted);
+    }
+
+    .spec-bullets {
+      margin: 4px 0 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .spec-bullets li {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--teal);
+      background: var(--surface-tint);
+      padding: 4px 10px;
+      border-radius: 8px;
+    }
+
+    /* ===== SPLIT EDITORIAL (PROCESS & ABOUT) ===== */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .editorial-photo {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 6px solid #FFFFFF;
+      box-shadow: var(--shadow-md);
+      aspect-ratio: 4 / 3;
+    }
+
+    .editorial-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .photo-caption {
+      position: absolute;
+      bottom: 14px;
+      right: 14px;
+      left: 14px;
+      background: rgba(255, 255, 255, 0.93);
+      backdrop-filter: blur(8px);
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 0.83rem;
+      color: var(--ink);
+      font-weight: 500;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .steps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .step-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
+      background: var(--teal);
+      color: #FFFFFF;
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .step-row h3 {
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .step-row p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    /* ===== ABOUT & CREDENTIALS ===== */
+    .about-copy p {
+      margin: 0 0 14px;
+      color: var(--ink-muted);
+      font-size: 0.98rem;
+    }
+
+    .about-copy strong {
+      color: var(--ink);
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 999px;
+      padding: 8px 15px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--teal);
+      margin-top: 6px;
+    }
+
+    .creds-panel {
+      margin-top: 34px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .cred-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cred-box h3 {
+      font-size: 1.25rem;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--teal);
+    }
+
+    .cred-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cred-list li {
+      position: relative;
+      padding-right: 18px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+
+    .cred-list li::before {
+      content: "";
+      position: absolute;
+      right: 0;
+      top: 9px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--terra);
+    }
+
+    /* ===== REVIEWS ===== */
+    .reviews-summary {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 22px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .reviews-score {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .score-num {
+      font-family: var(--font-serif);
+      font-size: 2.3rem;
+      font-weight: 700;
+      color: var(--teal);
+      line-height: 1;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    .review-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .review-text {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--ink);
+      line-height: 1.7;
+    }
+
+    .review-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 0.82rem;
+    }
+
+    .review-author {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .review-meta {
+      color: var(--ink-muted);
+    }
+
+    .review-tag {
+      background: var(--teal-soft);
+      color: var(--teal);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.76rem;
+      white-space: nowrap;
+    }
+
+    /* ===== FAQ ===== */
+    .faq-list {
+      max-width: 820px;
+      margin-inline: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .faq-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .faq-q {
+      width: 100%;
+      background: transparent;
+      border: none;
+      padding: 18px 20px;
+      text-align: right;
+      font-family: var(--font-sans);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-q:hover {
+      color: var(--teal);
+    }
+
+    .faq-chevron {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--bg-soft);
+      color: var(--teal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.22s ease, background-color 0.22s ease;
+    }
+
+    .faq-item.open .faq-chevron {
+      transform: rotate(180deg);
+      background: var(--teal);
+      color: #FFFFFF;
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+      line-height: 1.7;
+    }
+
+    .faq-item.open .faq-a {
+      display: block;
+    }
+
+    /* ===== CONTACT & WHATSAPP FORM ===== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    .wa-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .wa-card h3 {
+      font-size: 1.6rem;
+      margin-bottom: 6px;
+    }
+
+    .wa-card > p {
+      margin: 0 0 20px;
+      color: var(--ink-muted);
+      font-size: 0.94rem;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+      margin-bottom: 9px;
+    }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .chip {
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--ink-muted);
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+
+    .chip:hover {
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+
+    .chip.active {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #FFFFFF;
+      font-weight: 600;
+    }
+
+    .field-input, .field-textarea {
+      width: 100%;
+      border: 1.5px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      color: var(--ink);
+      background: #FFFFFF;
+      outline: none;
+      transition: border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+
+    .field-input:focus, .field-textarea:focus {
+      border-color: var(--teal);
+      box-shadow: 0 0 0 3px rgba(31, 78, 90, 0.12);
+    }
+
+    .field-textarea {
+      min-height: 82px;
+      resize: vertical;
+    }
+
+    .wa-preview {
+      background: var(--surface-tint);
+      border: 1px dashed rgba(31, 78, 90, 0.25);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      font-size: 0.85rem;
+      color: var(--ink);
+    }
+
+    .wa-preview-label {
+      display: block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--teal);
+      margin-bottom: 4px;
+    }
+
+    .clinic-card {
+      background: var(--teal);
+      color: #FFFFFF;
+      border-radius: var(--radius-lg);
+      padding: 26px 22px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .clinic-card h3 {
+      color: #FFFFFF;
+      font-size: 1.55rem;
+    }
+
+    .clinic-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.95rem;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .clinic-detail svg {
+      flex-shrink: 0;
+      color: #E8A68E;
+      margin-top: 3px;
+    }
+
+    .clinic-detail strong {
+      display: block;
+      color: #FFFFFF;
+      font-size: 0.92rem;
+    }
+
+    .nav-btns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .btn-nav {
+      background: rgba(255, 255, 255, 0.13);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.18s ease;
+    }
+
+    .btn-nav:hover {
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .btn-nav-full {
+      grid-column: 1 / -1;
+    }
+
+    /* ===== FOOTER ===== */
+    .site-footer {
+      background: #172428;
+      color: rgba(255, 255, 255, 0.78);
+      padding: 36px 0 100px;
+      font-size: 0.86rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    .footer-brand {
+      color: #FFFFFF;
+      font-family: var(--font-serif);
+      font-size: 1.2rem;
+      font-weight: 700;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px 20px;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+    }
+
+    /* ===== MOBILE STICKY BAR ===== */
+    .mobile-sticky {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 95;
+      background: rgba(252, 249, 244, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      display: flex;
+      gap: 10px;
+      box-shadow: 0 -8px 24px rgba(29, 43, 47, 0.08);
+    }
+
+    .mobile-sticky .btn-primary {
+      flex: 1;
+      padding: 12px 14px;
+    }
+
+    .mobile-sticky .btn-outline {
+      padding: 12px 18px;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (min-width: 768px) {
+      .container {
+        padding-inline: 28px;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .reviews-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .creds-panel {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .contact-grid {
+        grid-template-columns: 1.25fr 0.95fr;
+      }
+
+      .mobile-sticky {
+        display: none;
+      }
+
+      .site-footer {
+        padding-bottom: 40px;
+      }
+
+      .footer-inner {
+        flex-direction: row;
+        align-items: center;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .main-nav {
+        display: flex;
+      }
+
+      .header-phone {
+        display: inline-block;
+      }
+
+      .hero {
+        padding: 46px 0 56px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1.08fr 0.92fr;
+        gap: 48px;
+      }
+
+      .hero-media {
+        order: 2;
+      }
+
+      .hero-copy {
+        order: 1;
+      }
+
+      .trust-grid {
+        grid-template-columns: repeat(5, 1fr);
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .split-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand" aria-label="אלה רוזנטל - דף הבית">
+        <svg class="brand-mark" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="56" height="56" rx="16" fill="#E5EFF1"/>
+          <path d="M14 39C14 27.9543 20.268 19 28 19C35.732 19 42 27.9543 42 39" stroke="#1F4E5A" stroke-width="3.6" stroke-linecap="round"/>
+          <path d="M20.5 39C20.5 32.3726 23.8579 27 28 27C32.1421 27 35.5 32.3726 35.5 39" stroke="#C46D52" stroke-width="3.2" stroke-linecap="round"/>
+          <circle cx="28" cy="13.5" r="3" fill="#C46D52"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">אלה רוזנטל</span>
+          <span class="brand-sub">פיזיותרפיה התפתחותית ורצפת אגן · רחובות</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="ניווט ראשי">
+        <a href="#specialties">תחומי טיפול</a>
+        <a href="#process">תהליך העבודה</a>
+        <a href="#about">על אלה וההכשרות</a>
+        <a href="#reviews">חוות דעת</a>
+        <a href="#faq">שאלות נפוצות</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:0525831235" class="header-phone">052-583-1235</a>
+        <a href="https://wa.me/972525831235?text=%D7%94%D7%99%D7%99%20%D7%90%D7%9C%D7%94%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%AA%D7%99%D7%99%D7%A2%D7%A5%20%D7%9C%D7%92%D7%91%D7%99%20%D7%A4%D7%99%D7%96%D7%99%D7%95%D7%AA%D7%A8%D7%A4%D7%99%D7%94%20%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D." target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+          לוואטסאפ
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-media">
+          <div class="hero-arch">
+            <img src="assets/clinic-hero.jpg" alt="חדר קליניקה מואר ונעים לפיזיותרפיה התפתחותית לתינוקות וילדים ברחובות" width="1024" height="768" />
+          </div>
+          <div class="hero-badge hero-badge-top">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>בוגרת בובט (300 ש׳) ורצפת אגן ילדים</span>
+          </div>
+          <div class="hero-badge hero-badge-bottom">
+            <div class="stars" aria-label="דירוג 5 מתוך 5">★★★★★</div>
+            <div class="badge-title">ציון 5.0 ב־MedReviews ובגוגל</div>
+            <div class="badge-meta">8 חוות דעת הורים מאומתות</div>
+          </div>
+        </div>
+
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            פיזיותרפיה התפתחותית · רצפת אגן ילדים
+          </div>
+          <h1>
+            מלווה תינוקות וילדים <span class="highlight">בתנועה ובביטחון</span>, בקשב אמיתי לגוף ולנפש
+          </h1>
+          <p class="hero-lead">
+            אלה רוזנטל — פיזיותרפיסטית התפתחותית מוסמכת (רישיון משרד הבריאות), מומחית לשיקום רצפת אגן בילדים ומנחת הורים פרטנית. קליניקה פרטית ברחובות המשלבת ניסיון קליני עשיר עם שיתוף מלא של ההורים בכל צעד.
+          </p>
+
+          <div class="hero-info-card">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <strong>חיים ויצמן 15, רחובות</strong> · א׳–ו׳ 08:00–20:00 (שבת סגור)<br />
+              מקבלת משפחות מרחובות, נס ציונה, יבנה והסביבה · <strong>עברית, אנגלית ורוסית</strong>
+            </div>
+          </div>
+
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              לשיחת התייעצות בוואטסאפ
+            </a>
+            <a href="tel:0525831235" class="btn btn-outline">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span dir="ltr">052-583-1235</span>
+            </a>
+          </div>
+
+          <div class="hero-trust-inline">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              רישיון משרד הבריאות
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              ניסיון בביה״ח וולפסון ומאוחדת
+            </span>
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              אפשרות גם לייעוץ אונליין
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TRUST STRIP ===== -->
+    <div class="trust-strip">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <h3>מוסמכת משרד הבריאות</h3>
+              <p>תואר ראשון בפיזיותרפיה ורישיון עבודה רשמי</p>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon terra">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <div>
+              <h3>ניסיון בבתי חולים ומכונים</h3>
+              <p>ביה״ח וולפסון, מכון מאוחדת, עזר מציון ואלווין</p>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <h3>הכשרת בובט 300 שעות</h3>
+              <p>נוירו־התפתחותי, פגים ו־General Movements</p>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon terra">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <div>
+              <h3>שיקום רצפת אגן ילדים</h3>
+              <p>התמחות ייעודית בטיפול רגיש ומותאם גיל</p>
+            </div>
+          </div>
+
+          <div class="trust-item">
+            <div class="trust-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <div>
+              <h3>הדרכת הורים וגוף–נפש</h3>
+              <p>בוגרת סמינר הקיבוצים ולימודי ביוסינתזה</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== SPECIALTIES ===== -->
+    <section id="specialties" class="section-soft">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">תחומי הטיפול בקליניקה</span>
+          <h2>מעטפת פיזיותרפית מדויקת — מהחודשים הראשונים ועד גילאי בית הספר</h2>
+          <p>כל טיפול מותאם לאופי, לקצב ולמוטיבציה של הילד, תוך הדרכה ברורה להורים כדי שההתקדמות תימשך גם בבית.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="spec-card">
+            <div class="spec-top">
+              <div class="spec-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg>
+              </div>
+              <span class="spec-tag">גיל לידה – 3</span>
+            </div>
+            <h3>פיזיותרפיה התפתחותית לתינוקות</h3>
+            <p>אבחון וליווי עדין של אבני הדרך המוטוריות — מהרמת ראש, התהפכות וזחילה ועד לצעדים הראשונים, כולל טיפול בטורטיקוליס וליווי פגים.</p>
+            <ul class="spec-bullets">
+              <li>טורטיקוליס והעדפת צד</li>
+              <li>ליווי פגים</li>
+              <li>General Movements (0–5 ח׳)</li>
+            </ul>
+          </article>
+
+          <article class="spec-card accent">
+            <div class="spec-top">
+              <div class="spec-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 21c4.97 0 9-4.03 9-9s-4.03-9-9-9-9 4.03-9 9 4.03 9 9 9z"/><path d="M8.5 12.5c1.5 2 5.5 2 7 0"/><path d="M9 9h.01M15 9h.01"/></svg>
+              </div>
+              <span class="spec-tag">התמחות ייעודית</span>
+            </div>
+            <h3>פיזיותרפיה לרצפת אגן ילדים</h3>
+            <p>טיפול מקצועי, עדין ולא פולשני לשיקום ותיאום שרירי רצפת האגן בילדים, בסביבה בטוחה ומכבדת ובשיתוף פעולה מלא עם ההורים.</p>
+            <ul class="spec-bullets">
+              <li>אבחון מותאם גיל</li>
+              <li>הדרכה ביתית רגישה</li>
+              <li>תיאום שרירי ונשימתי</li>
+            </ul>
+          </article>
+
+          <article class="spec-card">
+            <div class="spec-top">
+              <div class="spec-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 17l6-6 4 4 6-8"/><polyline points="14 7 20 7 20 13"/></svg>
+              </div>
+              <span class="spec-tag">נוירו־התפתחותי</span>
+            </div>
+            <h3>עיכוב מוטורי והפרעות תנועה</h3>
+            <p>טיפול המבוסס על עקרונות שיטת בובט (300 שעות) וניסיון במרפאה להפרעות תנועה בביה״ח וולפסון — הפיכת כל תרגיל למשחק מעצים.</p>
+            <ul class="spec-bullets">
+              <li>עיכוב במוטוריקה גסה</li>
+              <li>שיטת בובט (Bobath)</li>
+              <li>קואורדינציה ותכנון תנועה</li>
+            </ul>
+          </article>
+
+          <article class="spec-card accent">
+            <div class="spec-top">
+              <div class="spec-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18"/></svg>
+              </div>
+              <span class="spec-tag">שיווי משקל</span>
+            </div>
+            <h3>שיקום וסטיבולרי בילדים</h3>
+            <p>חיזוק מערכת שיווי המשקל, היציבה ותחושת הביטחון בתנועה במרחב, באמצעות ציוד טיפולי מגוון ומותאם לקצב של הילד.</p>
+            <ul class="spec-bullets">
+              <li>שיווי משקל ויציבה</li>
+              <li>ביטחון בתנועה</li>
+              <li>שילוב חושי־תנועתי</li>
+            </ul>
+          </article>
+
+          <article class="spec-card">
+            <div class="spec-top">
+              <div class="spec-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+              </div>
+              <span class="spec-tag">גוף–נפש</span>
+            </div>
+            <h3>הדרכת הורים וגישת גוף–נפש</h3>
+            <p>מפגשי הדרכת הורים פרטניים המשלבים הבנה התפתחותית, כלים מסמינר הקיבוצים וגישת הביוסינתזה — כדי להעניק שקט וביטחון להורה ולילד.</p>
+            <ul class="spec-bullets">
+              <li>הדרכת הורים פרטנית</li>
+              <li>חיבור גוף–נפש ילדים</li>
+              <li>שילוב טבעי בשגרת הבית</li>
+            </ul>
+          </article>
+
+          <article class="spec-card accent">
+            <div class="spec-top">
+              <div class="spec-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <span class="spec-tag">קליניקה ואונליין</span>
+            </div>
+            <h3>ייעוץ אונליין, סדנאות והדרכת צוותים</h3>
+            <p>אפשרות לייעוץ מקצועי מרחוק, סדנאות להורים ותינוקות בחופשת לידה, וכן הדרכה מקצועית לצוותים חינוכיים ושיקומיים.</p>
+            <ul class="spec-bullets">
+              <li>ייעוץ אונליין</li>
+              <li>סדנאות חופשת לידה</li>
+              <li>הדרכת צוותים חינוכיים</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESS ===== -->
+    <section id="process">
+      <div class="container">
+        <div class="split-grid">
+          <div>
+            <div class="section-head" style="margin-bottom: 24px;">
+              <span class="section-label">איך זה עובד?</span>
+              <h2>תהליך מסודר, רגוע ושקוף — כדי שתרגישו בידיים טובות מהרגע הראשון</h2>
+              <p>המפגשים בנויים בקצב של הילד, עם מטרה ברורה בכל דקה וגמישות מלאה למה שהוא זקוק באותו רגע.</p>
+            </div>
+
+            <div class="steps-list">
+              <div class="step-row">
+                <div class="step-num">1</div>
+                <div>
+                  <h3>שיחת היכרות קצרה בוואטסאפ או בטלפון</h3>
+                  <p>מספרים לי בקצרה בן/בת כמה הילד, מה עולה מהשגרה או מטיפת חלב, ונבדוק יחד מה הכי נכון לעשות.</p>
+                </div>
+              </div>
+
+              <div class="step-row">
+                <div class="step-num">2</div>
+                <div>
+                  <h3>מפגש אבחון רגיש בגובה העיניים</h3>
+                  <p>יוצרים היכרות ואמון בסביבה נעימה ומאובזרת, מבצעים הערכה תנועתית יסודית ולומדים את מקורות המוטיבציה של הילד.</p>
+                </div>
+              </div>
+
+              <div class="step-row">
+                <div class="step-num">3</div>
+                <div>
+                  <h3>תוכנית משותפת וכלים פשוטים לבית</h3>
+                  <p>מחליטים יחד על מטרות ברורות ומקבלים תרגילים מותאמים שאפשר לשלב בקלות במשחק ובשגרת היום־יום.</p>
+                </div>
+              </div>
+
+              <div class="step-row">
+                <div class="step-num">4</div>
+                <div>
+                  <h3>ליווי צמוד והתקדמות מדידה</h3>
+                  <p>עוקבים יחד אחרי השיפור ממפגש למפגש ומדייקים את ההדרכה עד שהילד רוכש ביטחון ועצמאות בתנועה.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="editorial-photo">
+            <img src="assets/equipment-detail.jpg" alt="ציוד פיזיותרפיה התפתחותית טבעי ורגוע בקליניקה" width="1024" height="768" loading="lazy" />
+            <div class="photo-caption">קליניקה פרטית מאובזרת בציוד התפתחותי מגוון המאפשר טיפול משחקי, מדויק ונעים</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT & CREDENTIALS ===== -->
+    <section id="about" class="section-soft">
+      <div class="container">
+        <div class="split-grid">
+          <div class="editorial-photo">
+            <img src="assets/guidance-corner.jpg" alt="פינת הדרכת הורים ושיחה רגועה בקליניקה של אלה רוזנטל" width="1024" height="768" loading="lazy" />
+            <div class="photo-caption">שיח גלוי ושיתוף מלא של ההורים — כי ההתקדמות המשמעותית ביותר קורה כשההורים חלק מהדרך</div>
+          </div>
+
+          <div class="about-copy">
+            <div class="section-head" style="margin-bottom: 18px;">
+              <span class="section-label">על אלה רוזנטל</span>
+              <h2>מקצועיות קלינית עמוקה עם לב גדול וראיית גוף–נפש</h2>
+            </div>
+
+            <p>
+              שמי <strong>אלה רוזנטל</strong>, פיזיותרפיסטית התפתחותית לתינוקות וילדים, מטפלת בשיקום רצפת אגן בילדים ומנחת הורים פרטנית. בקליניקה הפרטית שלי ברחובות אני מאמינה שטיפול טוב מתחיל בקשר אמיתי — קודם כל לראות את הילד, להבין מה מניע אותו, ולתת לו ולהורים תחושת ביטחון מלאה.
+            </p>
+            <p>
+              לאורך השנים עבדתי במסגרות מובילות להתפתחות ושיקום ילדים — בהן <strong>המרפאה להפרעות תנועה של ילדים בבית החולים וולפסון</strong> (2024–2025), <strong>המכון להתפתחות הילד של מאוחדת ברחובות</strong>, <strong>הגן השיקומי של אלווין ירושלים</strong> ו<strong>המעון השיקומי עזר מציון ברחובות</strong>, שם אני מדריכה כיום את צוות הפיזיותרפיה.
+            </p>
+            <p>
+              השילוב בין ההכשרה הקלינית בפיזיותרפיה לבין לימודי הדרכת הורים (תוכנית תלת־שנתית בסמינר הקיבוצים) ולימודי גוף–נפש לילדים מאפשר להסתכל על הילד כמכלול שלם — גוף, רגש ומשפחה.
+            </p>
+
+            <div class="lang-pill">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span>שפות טיפול והדרכה: עברית · אנגלית · רוסית</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="creds-panel">
+          <div class="cred-box">
+            <h3>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              השכלה אקדמית ומקצועית
+            </h3>
+            <ul class="cred-list">
+              <li>תואר ראשון בפיזיותרפיה ורישיון עבודה של משרד הבריאות</li>
+              <li>בוגרת תוכנית תלת־שנתית להכשרת מדריכי הורים — סמינר הקיבוצים</li>
+              <li>בוגרת תוכנית שנתית ללימודי גוף–נפש ילדים — המרכז לפסיכותרפיה בגישת הביוסינתזה ומרכז גאיה</li>
+              <li>מדריכת סטודנטים לפיזיותרפיה מטעם אוניברסיטת אריאל</li>
+            </ul>
+          </div>
+
+          <div class="cred-box">
+            <h3>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              ניסיון קליני
+            </h3>
+            <ul class="cred-list">
+              <li>מנהלת קליניקה פרטית לפיזיותרפיה התפתחותית ורצפת אגן ילדים ברחובות</li>
+              <li>מדריכת צוות פיזיותרפיה במעון שיקומי עזר מציון ברחובות</li>
+              <li>פיזיותרפיסטית במרפאה להפרעות תנועה של ילדים, ביה״ח וולפסון (2024–2025)</li>
+              <li>פיזיותרפיסטית במכון להתפתחות הילד של מאוחדת רחובות ובגן השיקומי אלווין ירושלים</li>
+            </ul>
+          </div>
+
+          <div class="cred-box">
+            <h3>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              הכשרות וקורסים מתקדמים
+            </h3>
+            <ul class="cred-list">
+              <li>קורס בובט (Bobath) נוירו־התפתחותי לילדים — 300 שעות</li>
+              <li>קורס שיקום רצפת אגן ילדים · שיקום וסטיבולרי בילדים</li>
+              <li>הערכה וטיפול בפגים · התפתחות התינוק הבריא · General Movements (0–5 ח׳)</li>
+              <li>קורס TAMO · איתור מוקדם של אוטיזם · CBT בילדים · אכילה ותנועה בראי ה־ICF</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-label">מה הורים מספרים</span>
+          <h2>חוות דעת מאומתות של משפחות שליוותה אלה</h2>
+          <p>כל הציטוטים להלן הם חוות דעת אמיתיות ומאומתות שפורסמו בפרופיל של אלה ב־MedReviews.</p>
+        </div>
+
+        <div class="reviews-summary">
+          <div class="reviews-score">
+            <div class="score-num">5.0</div>
+            <div>
+              <div class="stars" aria-label="5 מתוך 5 כוכבים">★★★★★</div>
+              <div style="font-size: 0.9rem; font-weight: 600; color: var(--ink);">8 חוות דעת מאומתות ב־MedReviews · 5.0 בגוגל</div>
+              <div style="font-size: 0.8rem; color: var(--ink-muted);">הורים מרחובות, נס ציונה, יבנה והסביבה</div>
+            </div>
+          </div>
+          <a href="https://www.medreviews.co.il/provider/rosental-ela" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+            לצפייה בכל חוות הדעת ב־MedReviews
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <p class="review-text">
+              ״הגעתי לאלה עם הבת שלי כשהייתה בת שנה, עם עיכוב במוטוריקה הגסה וממש הצלחתי לראות שיפור משמעותי בין טיפול לטיפול. קיבלנו תרגילים מותאמים בדיוק לה, שאפשר לשלב ביום יום שלנו, וההתקדמות הגיעה בהתאם. אלה ליוותה אותה בסבלנות ועם המון יצירתיות ואהבה, עד הצעדים הראשונים שלה.״
+            </p>
+            <div class="review-footer">
+              <div>
+                <div class="review-author">מיכל, יבנה</div>
+                <div class="review-meta">MedReviews · אפריל 2026</div>
+              </div>
+              <span class="review-tag">פיזיותרפיה לתינוקות</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">
+              ״אלה מקצועית, נעימה ומסורה. רואים את חיבתה הרבה והגישה לילדים והטיפים שנתנה לנו היו מצוינים והביאו לשיפור משמעותי.״
+            </p>
+            <div class="review-footer">
+              <div>
+                <div class="review-author">חן יחזקאל צור</div>
+                <div class="review-meta">MedReviews · ספטמבר 2026</div>
+              </div>
+              <span class="review-tag">טיפול בטורטיקוליס</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">
+              ״אשת מקצוע מיומנת מאוד, יסודית וקשובה. הגישה שלה לילדים פשוט קסומה – היא מצליחה להפוך כל תרגיל לחוויה חיובית ומעצימה. אלה רגישה, נעימה ומשרה ביטחון רב גם על הילדים וגם עלינו כהורים. היא יודעת מתי לדחוף ומתי להכיל, ותמיד בחיוך ובמאור פנים.״
+            </p>
+            <div class="review-footer">
+              <div>
+                <div class="review-author">משפחת אליהו, רחובות</div>
+                <div class="review-meta">MedReviews · פברואר 2026</div>
+              </div>
+              <span class="review-tag">פיזיותרפיה לילדים</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <p class="review-text">
+              ״במהלך הטיפול של בני אצל אלה גיליתי לא רק את הפן המקצועי שלה והאבחון החד, אלא גם את היכולת ליצור קשר ולהתחבר לילד. כל דקה במהלך טיפול אצל אלה מוכוונת מטרה, אבל הכל נעשה בגמישות ותוך תקשורת גלויה מולי, הסבר והחלטות משותפות לגבי התכנית.״
+            </p>
+            <div class="review-footer">
+              <div>
+                <div class="review-author">יעל דמארי, רחובות</div>
+                <div class="review-meta">MedReviews · דצמבר 2025</div>
+              </div>
+              <span class="review-tag">פיזיותרפיה לילדים</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" class="section-soft">
+      <div class="container">
+        <div class="section-head centered">
+          <span class="section-label">שאלות נפוצות</span>
+          <h2>כל מה שהורים שואלים לפני הפגישה הראשונה</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button class="faq-q" type="button" aria-expanded="true">
+              <span>מתי כדאי לפנות לאבחון פיזיותרפיה התפתחותית?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-a">
+              בכל שלב שבו עולה שאלה או תחושה שכדאי לבדוק — העדפת צד או טורטיקוליס, קושי בשכיבה על הבטן, א־סימטריה בתנועה, ליווי לאחר פגות, עיכוב בהתהפכות, זחילה או הליכה, או המלצה שהתקבלה בטיפת חלב. לפעמים מפגש הערכה והדרכה אחד מדויק כבר עושה הבדל גדול בבית.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>איך מתבצע טיפול פיזיותרפיה לרצפת אגן בילדים?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-a">
+              הטיפול מותאם במיוחד לילדים, נעשה בצורה עדינה, לא פולשנית ובאווירה נעימה ובטוחה. שמים דגש על נשימה, יציבה, מודעות ותיאום שרירי, לצד הדרכה מותאמת להורים ליצירת הרגלים בריאים ורגועים בבית.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>האם ההורים נוכחים בטיפול ומקבלים כלים להמשך בבית?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-a">
+              בהחלט. שיתוף ההורים הוא חלק מרכזי בגישה הטיפולית שלי. במהלך המפגש מסבירים כל שלב בגובה העיניים, מחליטים יחד על היעדים, ויוצאים עם תרגילים פשוטים וברורים שאפשר לשלב בטבעיות בשגרת המשחק בבית.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>האם אפשר לקיים גם ייעוץ אונליין?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-a">
+              כן, ניתן לתאם ייעוץ אונליין והדרכת הורים מרחוק. לתיאום והתאמה לפי צורך הילד פשוט שולחים הודעה בוואטסאפ ונבדוק יחד האם מפגש בקליניקה או באונליין מתאים יותר.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>באילו שפות מתקיימים המפגשים?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-a">
+              הטיפולים והדרכות ההורים מתקיימים בעברית, באנגלית וברוסית — לבחירת המשפחה.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>איפה הקליניקה נמצאת ומה שעות הפעילות?</span>
+              <span class="faq-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg>
+              </span>
+            </button>
+            <div class="faq-a">
+              הקליניקה נמצאת ברחוב חיים ויצמן 15, רחובות. שעות הפעילות הן ימים א׳–ו׳ בין 08:00 ל־20:00 (שבת סגור), בתיאום מראש.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT & WHATSAPP FORM ===== -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="wa-card">
+            <span class="section-label">יצירת קשר מהירה</span>
+            <h3>שיחת התייעצות ישירה בוואטסאפ</h3>
+            <p>בוחרים תחום וגיל — וההודעה מוכנה לשליחה ישירה לאלה בלי טפסים מסורבלים.</p>
+
+            <form id="waForm">
+              <div class="form-group">
+                <span class="form-label">1. במה אוכל לעזור?</span>
+                <div class="chip-group" data-group="topic">
+                  <button type="button" class="chip active" data-val="פיזיותרפיה התפתחותית לתינוק/ת">פיזיותרפיה התפתחותית</button>
+                  <button type="button" class="chip" data-val="פיזיותרפיה לרצפת אגן ילדים">רצפת אגן ילדים</button>
+                  <button type="button" class="chip" data-val="טורטיקוליס או ליווי פגים">טורטיקוליס / פגים</button>
+                  <button type="button" class="chip" data-val="שיקום וסטיבולרי ושיווי משקל">שיווי משקל</button>
+                  <button type="button" class="chip" data-val="הדרכת הורים פרטנית">הדרכת הורים</button>
+                  <button type="button" class="chip" data-val="ייעוץ אונליין">ייעוץ אונליין</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <span class="form-label">2. גיל הילד/ה</span>
+                <div class="chip-group" data-group="age">
+                  <button type="button" class="chip active" data-val="0–6 חודשים">0–6 חודשים</button>
+                  <button type="button" class="chip" data-val="6–18 חודשים">6–18 חודשים</button>
+                  <button type="button" class="chip" data-val="1.5–4 שנים">1.5–4 שנים</button>
+                  <button type="button" class="chip" data-val="4+ שנים">4+ שנים</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="parentName">3. שמך (אופציונלי)</label>
+                <input id="parentName" class="field-input" type="text" placeholder="למשל: דנה" autocomplete="name" />
+              </div>
+
+              <div class="form-group">
+                <label class="form-label" for="parentNotes">4. כמה מילים על מה שתרצו לבדוק (אופציונלי)</label>
+                <textarea id="parentNotes" class="field-textarea" placeholder="למשל: העדפת צד, התייעצות לאחר טיפת חלב, קושי בגמילה..."></textarea>
+              </div>
+
+              <div class="wa-preview">
+                <span class="wa-preview-label">תצוגה מקדימה של ההודעה שתיפתח בוואטסאפ:</span>
+                <span id="waPreviewText"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%; padding: 14px 20px; font-size: 1rem;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                שליחת ההודעה בוואטסאפ לאלה
+              </button>
+            </form>
+          </div>
+
+          <aside class="clinic-card" aria-label="פרטי הקליניקה וניווט">
+            <div>
+              <span style="font-size: 0.8rem; color: #E8A68E; font-weight: 700; letter-spacing: 0.04em;">פרטי הקליניקה</span>
+              <h3 style="margin-top: 4px;">אלה רוזנטל · רחובות</h3>
+            </div>
+
+            <div class="clinic-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <div>
+                <strong>כתובת הקליניקה</strong>
+                חיים ויצמן 15, רחובות<br />
+                נגישה למשפחות מרחובות, נס ציונה, יבנה והסביבה
+              </div>
+            </div>
+
+            <div class="clinic-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              <div>
+                <strong>שעות פעילות</strong>
+                ראשון – שישי: 08:00–20:00<br />
+                שבת: סגור (בתיאום מראש)
+              </div>
+            </div>
+
+            <div class="clinic-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <div>
+                <strong>טלפון ווואטסאפ</strong>
+                <a href="tel:0525831235" dir="ltr" style="text-decoration: underline;">052-583-1235</a>
+              </div>
+            </div>
+
+            <div class="clinic-detail">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <div>
+                <strong>שפות טיפול</strong>
+                עברית · אנגלית · רוסית
+              </div>
+            </div>
+
+            <div class="nav-btns">
+              <a class="btn-nav" href="https://waze.com/ul?q=%D7%97%D7%99%D7%99%D7%9D+%D7%95%D7%99%D7%A6%D7%9E%D7%9F+15+%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA&navigate=yes" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+                ניווט ב־Waze
+              </a>
+              <a class="btn-nav" href="https://www.google.com/maps/search/?api=1&query=%D7%97%D7%99%D7%99%D7%9D+%D7%95%D7%99%D7%A6%D7%9E%D7%9F+15+%D7%A8%D7%97%D7%95%D7%91%D7%95%D7%AA" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                Google Maps
+              </a>
+              <a class="btn-nav btn-nav-full" href="https://www.facebook.com/elaela.rosental/" target="_blank" rel="noopener">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                עמוד הפייסבוק של אלה רוזנטל
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">אלה רוזנטל</div>
+        <div>פיזיותרפיה התפתחותית ורצפת אגן ילדים · חיים ויצמן 15, רחובות</div>
+      </div>
+      <div class="footer-links">
+        <a href="#specialties">תחומי טיפול</a>
+        <a href="#about">על אלה</a>
+        <a href="#reviews">חוות דעת</a>
+        <a href="#faq">שאלות נפוצות</a>
+        <a href="tel:0525831235" dir="ltr">052-583-1235</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== MOBILE STICKY CTA BAR ===== -->
+  <div class="mobile-sticky" role="region" aria-label="יצירת קשר מהירה">
+    <a href="#contact" class="btn btn-primary">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      שיחת התייעצות בוואטסאפ
+    </a>
+    <a href="tel:0525831235" class="btn btn-outline" aria-label="חיוג לאלה רוזנטל">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      חיוג
+    </a>
+  </div>
+
+  <script>
+    // FAQ Accordion
+    document.querySelectorAll('.faq-q').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach((el) => {
+          el.classList.remove('open');
+          el.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+        });
+        if (!isOpen) {
+          item.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    // Smart WhatsApp Form
+    const state = {
+      topic: 'פיזיותרפיה התפתחותית לתינוק/ת',
+      age: '0–6 חודשים',
+    };
+
+    const nameInput = document.getElementById('parentName');
+    const notesInput = document.getElementById('parentNotes');
+    const previewEl = document.getElementById('waPreviewText');
+
+    function buildMessage() {
+      const name = nameInput.value.trim();
+      const notes = notesInput.value.trim();
+      let msg = 'היי אלה, ';
+      if (name) msg += 'שמי ' + name + '. ';
+      msg += 'אשמח להתייעץ לגבי ' + state.topic + ' (גיל: ' + state.age + ').';
+      if (notes) msg += ' ' + notes;
+      return msg;
+    }
+
+    function updatePreview() {
+      previewEl.textContent = buildMessage();
+    }
+
+    document.querySelectorAll('.chip-group').forEach((group) => {
+      const key = group.dataset.group;
+      group.querySelectorAll('.chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          group.querySelectorAll('.chip').forEach((c) => c.classList.remove('active'));
+          chip.classList.add('active');
+          state[key] = chip.dataset.val;
+          updatePreview();
+        });
+      });
+    });
+
+    nameInput.addEventListener('input', updatePreview);
+    notesInput.addEventListener('input', updatePreview);
+    updatePreview();
+
+    document.getElementById('waForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const url = 'https://wa.me/972525831235?text=' + encodeURIComponent(buildMessage());
+      window.open(url, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
