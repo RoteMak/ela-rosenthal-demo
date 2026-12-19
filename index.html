@@ -1220,6 +1220,12 @@
       }
     }
   </style>
+  <link rel="stylesheet" href="legal.css" />
+  <style>
+    /* Legal modals / cookie notice theme (matches site palette) */
+    :root { --lg-surface:#FFFFFF; --lg-bg:#FCF9F4; --lg-ink:#1D2B2F; --lg-muted:#526166; --lg-primary:#1F4E5A; --lg-primary-dark:#163A44; --lg-accent:#C46D52; --lg-soft:#E5EFF1; --lg-border:rgba(31,78,90,.16); --lg-display:'Frank Ruhl Libre',Georgia,serif; --lg-body:'Heebo',system-ui,sans-serif; --lg-radius:24px; }
+    @media (max-width: 767px) { :root { --lg-mobile-bar: 72px; } }
+  </style>
 </head>
 <body>
 
@@ -1989,5 +1995,13 @@
       window.open(url, '_blank', 'noopener');
     });
   </script>
+  <!-- ===== Legal (accessibility statement + privacy policy) & Google Analytics 4 ===== -->
+  <script>
+    // GA4 plug-and-play: leave ga4MeasurementId empty ('') to keep analytics fully OFF.
+    // To enable Google Analytics, insert the client's Measurement ID, e.g. 'G-XXXXXXXXXX'.
+    window.SITE_ANALYTICS = { ga4MeasurementId: '' };
+    window.SITE_LEGAL = { key: 'ela-rosenthal', name: 'אלה רוזנטל – פיזיותרפיה התפתחותית ורצפת אגן ילדים', shortName: 'אלה', address: 'חיים ויצמן 15, רחובות', phone: '052-583-1235', tel: '0525831235', wa: '972525831235' };
+  </script>
+  <script src="legal.js" defer></script>
 </body>
 </html>
